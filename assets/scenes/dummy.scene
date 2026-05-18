@@ -1,0 +1,4 @@
+mesh=assets/meshes/cube.obj
+position=0,0,-5
+orientation=0,0,0,1
+scale=1,1,1
